@@ -1,11 +1,14 @@
 package daw;
 
-public abstract class Ropa implements SeEnvia{
+public abstract class Ropa extends Producto implements SeEnvia{
  private String marca;
 
- public Ropa(String marca) {
-    this.marca = marca;
- }
+ 
+
+ public Ropa(int codigo, double precio, String descrp, double iva, String marca) {
+   super(codigo, precio, descrp, iva);
+   this.marca = marca;
+}
 
  public String getMarca() {
     return marca;

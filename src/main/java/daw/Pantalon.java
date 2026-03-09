@@ -3,8 +3,10 @@ package daw;
 public final class Pantalon extends Ropa{
     private String talla;
 
-    public Pantalon(String marca, String talla) {
-        super(marca);
+    
+
+    public Pantalon(int codigo, double precio, String descrp, double iva, String marca, String talla) {
+        super(codigo, precio, descrp, iva, marca);
         this.talla = talla;
     }
 

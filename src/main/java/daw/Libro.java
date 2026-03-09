@@ -3,12 +3,17 @@ package daw;
 import java.util.Collection;
 import java.util.Collections;
 
-public abstract class Libro implements Comparable{
+public abstract class Libro extends Producto implements Comparable {
     private String isbn;
 
-    public Libro(String isbn) {
+    
+
+    public Libro(int codigo, double precio, String descrp, double iva, String isbn) {
+        super(codigo, precio, descrp, iva);
         this.isbn = isbn;
     }
+
+    public abstract void progresoLectura();
 
     public String getIsbn() {
         return isbn;

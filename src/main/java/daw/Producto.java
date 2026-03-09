@@ -11,6 +11,11 @@ public abstract class Producto {
         this.descrp = descrp;
         this.iva = iva;
     }
+    
+
+    public Producto() {
+    }
+
 
     public int getCodigo() {
         return codigo;
