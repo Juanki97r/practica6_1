@@ -3,7 +3,7 @@ package daw;
 import java.util.Collection;
 import java.util.Collections;
 
-public abstract class Libro extends Producto implements Comparable {
+public abstract class Libro extends Producto implements Comparable<Libro> {
     private String isbn;
 
     
@@ -29,8 +29,8 @@ public abstract class Libro extends Producto implements Comparable {
     }
 
     @Override
-    public int compareTo(Object arg0) {
-        return compareTo(isbn);
+    public int compareTo(Libro arg0) {
+        return this.isbn.compareTo(arg0.isbn);
     }
 
     @Override

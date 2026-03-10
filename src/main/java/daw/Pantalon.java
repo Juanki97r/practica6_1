@@ -23,9 +23,6 @@ public final class Pantalon extends Ropa{
         return "Pantalon [talla=" + talla + "]";
     }
 
-    @Override
-    public void enviar(String direccion) {
-       System.out.println(toString() + " " + direccion);
-    }
+    
     
 }

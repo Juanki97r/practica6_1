@@ -1,6 +1,6 @@
 package daw;
 
-public abstract class Ropa extends Producto implements SeEnvia{
+public abstract class Ropa extends Producto implements SeEnvia,  Comparable<Ropa>{
  private String marca;
 
  
@@ -23,5 +23,14 @@ public abstract class Ropa extends Producto implements SeEnvia{
     return "Ropa [marca=" + marca + "]";
  }
 
+ @Override
+public int compareTo(Ropa arg0) {
+   return this.marca.compareTo(arg0.marca);
+}
+
+ @Override
+    public void enviar(String direccion) {
+       System.out.println(toString() + " " + direccion);
+    }
  
 }
