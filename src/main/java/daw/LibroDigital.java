@@ -25,7 +25,7 @@ public final class LibroDigital extends Libro implements SeDescarga{
 
     @Override
     public void descargar() {
-        System.out.println("http://Juan_Carlos_Redondo_Rodriguez.daw/"+hashCode());
+        System.out.println("http://Juan_Carlos_Redondo_Rodriguez.daw/ "+this.hashCode());
     }
 
     @Override

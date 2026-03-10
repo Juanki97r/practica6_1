@@ -114,9 +114,18 @@ public class MiTienda {
         // uso el metodo contains para ver si la lista contiene el libro 1
         System.out.println(listaLibros.contains(l1));
 
-        // El 15 y el 16 no se puede hacer ya que <SeEnvia> no es un objeto, es una
-        // interfaz donde se declara un metodo
-        // que no seran usados por todos los hijos de una clase
+        // El 15 
+        List<SeEnvia> listaEnvios = new ArrayList<>();
+        for (Producto p : lista) {
+            if( p instanceof SeEnvia){
+                listaEnvios.add((SeEnvia)p);
+            }
+        }
+
+        //16
+        for (SeEnvia envio : listaEnvios) {
+            envio.enviar("Calle Real");
+        }
 
         // recorro la lista de libros y ejecuto los metodos abstractos
         for (Libro l : listaLibros) {
